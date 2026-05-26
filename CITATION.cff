@@ -12,7 +12,7 @@ authors:
 version: "1.0.0"
 date-released: 2026-05-23
 license: MIT
-repository-code: "https://github.com/alikeivanmarz/procedural-fair-hr-decisions"
+repository-code: "https://github.com/nahid-hasan-lipu/procedural-fair-hr-decisions"
 keywords:
   - algorithmic fairness
   - procedural justice

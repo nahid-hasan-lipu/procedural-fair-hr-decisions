@@ -74,7 +74,7 @@ The package targets Python 3.10. The canonical environment is specified by
 [`environment.yml`](environment.yml).
 
 ```bash
-git clone https://github.com/alikeivanmarz/procedural-fair-hr-decisions.git
+git clone https://github.com/nahid-hasan-lipu/procedural-fair-hr-decisions.git
 cd procedural-fair-hr-decisions
 conda env create -f environment.yml
 conda activate procedural-fair-hr
